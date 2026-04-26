@@ -1,0 +1,5 @@
+# Cloudflare Workers AI doesn't require an API key for Llama 3.3
+# The AI binding is automatically available in your Worker environment
+# 
+# If you want to use an external LLM (like OpenAI), uncomment and set:
+# OPENAI_API_KEY=your_openai_api_key_here
